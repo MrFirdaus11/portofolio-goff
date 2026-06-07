@@ -1,0 +1,114 @@
+{
+  "name": "Firdaus",
+  "brand": "Goff Dev",
+  "title": "I build things for the web.",
+  "tagline": "Full Stack Developer",
+  "greeting": "Hi, my name is,",
+  "description": "I'm a full stack developer based in Indonesia who specializes in building exceptional digital experiences. Currently focused on crafting fast, accessible, and beautifully designed web applications — powered by AI, built with care.",
+  "email": "firdaus@goffdev.com",
+  "location": "Indonesia",
+  "available": true,
+  "resumeUrl": "/resume.pdf",
+  "avatar": "/avatar.png",
+  "contact": {
+    "overline": "What's Next?",
+    "heading": "Get In Touch",
+    "description": "I'm currently open to new opportunities. Whether you have a project in mind, a question, or just want to say hi — my inbox is always open. I'll try my best to get back to you!",
+    "cta": "Say Hello"
+  },
+  "social": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/goffdev",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/goffdev",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/goffdev",
+      "icon": "instagram"
+    }
+  ],
+  "skills": [
+    "JavaScript (ES6+)",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "Node.js",
+    "Tailwind CSS",
+    "Git & GitHub"
+  ],
+  "about": "Hello! I'm Firdaus, a full stack developer who loves creating things that live on the internet. My journey into web development started with curiosity about how websites work — and now I build them for a living.\n\nI specialize in building web applications from the ground up: from designing the architecture to writing the front-end and back-end code. I've worked on company profiles, internal tools, academic platforms, and personal projects — always with a focus on quality and user experience.\n\nHere are a few technologies I've been working with recently:",
+  "experience": [
+    {
+      "id": "exp-1",
+      "period": "2023 — Present",
+      "role": "Freelance Full Stack Developer",
+      "company": "Friends & Network",
+      "companyUrl": "",
+      "bullets": [
+        "Develop and maintain web applications for clients across various industries including hospitality, education, and e-commerce",
+        "Work closely with clients to translate requirements into technical solutions — from UI design to database architecture",
+        "Build and deploy applications using Next.js, Laravel, and PHP with a focus on performance and maintainability",
+        "Collaborate with designers and stakeholders to deliver polished, production-ready products on schedule"
+      ],
+      "tech": [
+        "Next.js",
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "period": "2022 — 2023",
+      "role": "Web Developer Intern",
+      "company": "Local Tech Agency",
+      "companyUrl": "",
+      "bullets": [
+        "Assisted senior developers in building and maintaining client websites and internal tools",
+        "Implemented responsive UI components and integrated REST APIs into front-end applications",
+        "Participated in code reviews and contributed to improving development workflow and documentation",
+        "Gained hands-on experience with agile development practices and client communication"
+      ],
+      "tech": [
+        "PHP",
+        "JavaScript",
+        "MySQL",
+        "Bootstrap"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1775660127598",
+      "featured": true,
+      "title": "Project Baru",
+      "description": "Deskripsi project kamu.",
+      "tech": [],
+      "url": "",
+      "github": "",
+      "image": "/uploads/1775660137345-578450380-WhatsAppImage2026-04-07at19.54.41.jpeg"
+    },
+    {
+      "id": "proj-1775659141428",
+      "featured": true,
+      "title": "Tranking kegiatan",
+      "description": "Di aplikasi ini bisa melakukan tranking kegiatan ",
+      "tech": [
+        "Next.js"
+      ],
+      "url": "",
+      "github": "",
+      "image": "/uploads/1775660015383-492677332-logo123.jpeg"
+    }
+  ]
+}
